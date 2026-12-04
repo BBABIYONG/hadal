@@ -136,7 +136,8 @@
         "pink"
       ],
       "series": "tsuji",
-      "part": 1
+      "part": 1,
+      "seriesTitle": "사케도코로 츠지"
     },
     {
       "id": "omagaoka",
@@ -406,7 +407,8 @@
       ],
       "lore": [],
       "series": "tsuji",
-      "part": 2
+      "part": 2,
+      "seriesTitle": "사케도코로 츠지"
     },
     {
       "id": "be-my-book",

@@ -246,7 +246,7 @@
     return entries().filter(function (e) {
       var w = e.w, c = e.c;
       if (filter.tag && (w.tags || []).indexOf(filter.tag) < 0) return false;
-      if (filter.work && w.id !== filter.work) return false;
+      if (filter.work && (w.series || w.id) !== filter.work) return false;
       if (!q) return true;
       return [c.name, c.en, c.role, w.title, w.code, (w.tags || []).join(" ")].join(" ").toLowerCase().indexOf(q) >= 0;
     });
@@ -290,9 +290,13 @@
       "</div>" +
       '<div class="tune by-work"><span class="tiny">WORK ▸</span>' +
         '<div class="freq" id="wfreq"><button type="button" data-work="" class="' + (filter.work ? "" : "on") + '">ALL</button>' +
-          sorted(D.works).filter(function (w) { return w.public !== false; }).map(function (w) {
-            return '<button type="button" data-work="' + esc(w.id) + '" class="' + (filter.work === w.id ? "on" : "") + '">' + esc(w.title) + "</button>";
-          }).join("") +
+          (function () { /* 시리즈는 버튼 하나로 */
+            var seen = {};
+            return sorted(D.works).filter(function (w) { return w.public !== false; }).map(function (w) {
+              var k = w.series || w.id; if (seen[k]) return ""; seen[k] = 1;
+              return '<button type="button" data-work="' + esc(k) + '" class="' + (filter.work === k ? "on" : "") + '">' + esc(w.seriesTitle || w.title) + "</button>";
+            }).join("");
+          })() +
         "</div>" +
       "</div></header>" +
       '<div class="frame" id="slot">' + slot(list) + "</div>";
