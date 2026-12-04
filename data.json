@@ -239,7 +239,24 @@
             "여우 창문 너머로 보면 금빛 여우 귀와 꼬리가 보인다.",
             "여우가 되면 책상 밑으로 쏙 숨어 버린다."
           ],
-          "gallery": [],
+          "gallery": [
+            {
+              "src": "images/omg-kohaku-base.webp",
+              "cap": "기본"
+            },
+            {
+              "src": "images/omg-kohaku-smile.webp",
+              "cap": "미소"
+            },
+            {
+              "src": "images/omg-kohaku-popular.webp",
+              "cap": "인기인"
+            },
+            {
+              "src": "images/omg-kohaku-flustered.webp",
+              "cap": "당황"
+            }
+          ],
           "prompts": {
             "character": "",
             "outfit": ""
@@ -279,7 +296,24 @@
           "tmi": [
             "여우 창문 너머로 보면 검은 깃털 날개가 보인다."
           ],
-          "gallery": [],
+          "gallery": [
+            {
+              "src": "images/omg-hayate-base.webp",
+              "cap": "기본"
+            },
+            {
+              "src": "images/omg-hayate-wary.webp",
+              "cap": "경계"
+            },
+            {
+              "src": "images/omg-hayate-angry.webp",
+              "cap": "분노"
+            },
+            {
+              "src": "images/omg-hayate-approve.webp",
+              "cap": "인정"
+            }
+          ],
           "prompts": {
             "character": "",
             "outfit": ""
@@ -320,7 +354,24 @@
             "여우 창문 너머로 보면 머리 위에 물 고인 접시가 보인다.",
             "안경을 밀어 올리는 버릇이 있다."
           ],
-          "gallery": [],
+          "gallery": [
+            {
+              "src": "images/omg-nagi-base.webp",
+              "cap": "기본"
+            },
+            {
+              "src": "images/omg-nagi-smile.webp",
+              "cap": "미소"
+            },
+            {
+              "src": "images/omg-nagi-care.webp",
+              "cap": "챙김"
+            },
+            {
+              "src": "images/omg-nagi-angry.webp",
+              "cap": "분노"
+            }
+          ],
           "prompts": {
             "character": "",
             "outfit": ""
@@ -360,7 +411,24 @@
           "tmi": [
             "여우 창문 너머로 보면 하얀 포니테일 사이로 붉은 외뿔이 솟아 있다."
           ],
-          "gallery": [],
+          "gallery": [
+            {
+              "src": "images/omg-gou-base.webp",
+              "cap": "기본"
+            },
+            {
+              "src": "images/omg-gou-bet.webp",
+              "cap": "내기"
+            },
+            {
+              "src": "images/omg-gou-store.webp",
+              "cap": "매점"
+            },
+            {
+              "src": "images/omg-gou-strength.webp",
+              "cap": "괴력"
+            }
+          ],
           "prompts": {
             "character": "",
             "outfit": ""
