@@ -765,6 +765,46 @@
         ],
         "img": "images/soon-shenmo.webp",
         "label": "REMAKE · COMING SOON"
+      },
+      {
+        "name": "곡정산",
+        "en": "향혼귀인",
+        "tags": [
+          "판타지",
+          "로맨스"
+        ],
+        "img": "images/soon-gok-jeongsan.webp",
+        "label": "NPC"
+      },
+      {
+        "name": "곡소연",
+        "en": "향혼귀인",
+        "tags": [
+          "판타지",
+          "로맨스"
+        ],
+        "img": "images/soon-gok-soyeon.webp",
+        "label": "NPC"
+      },
+      {
+        "name": "진 사장",
+        "en": "향혼귀인",
+        "tags": [
+          "판타지",
+          "로맨스"
+        ],
+        "img": "images/soon-jin.webp",
+        "label": "NPC"
+      },
+      {
+        "name": "도사 루천",
+        "en": "향혼귀인",
+        "tags": [
+          "판타지",
+          "로맨스"
+        ],
+        "img": "images/soon-lucheon.webp",
+        "label": "NPC"
       }
     ],
     "station": {
