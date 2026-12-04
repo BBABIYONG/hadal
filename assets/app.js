@@ -186,6 +186,7 @@
     view.innerHTML =
       '<section class="frame soon-list">' +
         '<div class="soon-h"><span class="big">01</span><h2>곧 올라올 것들<i>incoming</i></h2><span class="tiny">' + pad(list.length) + " signals</span></div>" +
+        (list.length ? "" : '<div class="soon-wait"><span class="tiny br">standby</span><p>대기 중 — 아직 잡힌 신호가 없습니다.</p></div>') +
         '<div class="soons">' + list.map(function (t, k) {
           return '<figure class="soon">' +
             '<div class="meta"><span>( ' + pad(k + 1) + " )</span><span>COMING SOON</span></div>" +

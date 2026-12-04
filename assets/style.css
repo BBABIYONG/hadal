@@ -829,3 +829,9 @@ body.is-surface .now b .caret{background:var(--blue)}
 body.booting .top{border-bottom-color:transparent}
 body.booting .top::after,body.booting .foot{display:none}
 body.booting .nav{visibility:hidden}
+
+/* 수신함이 비었을 때 */
+.soon-wait{padding:70px 0 40px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.soon-wait .br{color:var(--blue);letter-spacing:.2em}
+.soon-wait p{margin:0;font-family:var(--kr-serif);font-size:1.05rem;color:var(--ink-2)}
+.soon-wait p::after{content:"";display:inline-block;width:2px;height:1em;margin-left:6px;vertical-align:-.12em;background:var(--blue);animation:caret 1s steps(1) infinite}
