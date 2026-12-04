@@ -467,7 +467,24 @@
             "잠든 이의 이마에 첫 문장을 새겨 사람을 한 권의 책으로 엮는 금지 마법, **서적화**. 그가 밤마다 펼치려는 책은 당신이다.",
             "페르소나에 마녀·마법사라고 적으면, 그와 대등한 존재로 마주할 수 있다."
           ],
-          "gallery": [],
+          "gallery": [
+            {
+              "src": "images/bmb-sepher-date.webp",
+              "cap": "데이트"
+            },
+            {
+              "src": "images/bmb-sepher-bookify.webp",
+              "cap": "서적화 시도"
+            },
+            {
+              "src": "images/bmb-sepher-forest.webp",
+              "cap": "숲"
+            },
+            {
+              "src": "images/bmb-sepher-hide.webp",
+              "cap": "가림"
+            }
+          ],
           "prompts": {
             "character": "",
             "outfit": ""
@@ -504,7 +521,24 @@
             "불꽃 머리에 마시멜로를 구워 볼 수 있다.",
             "당신을 \"필멸자님\"이라 부른다."
           ],
-          "gallery": [],
+          "gallery": [
+            {
+              "src": "images/bmb-esh-gossip.webp",
+              "cap": "뒷담"
+            },
+            {
+              "src": "images/bmb-esh-marshmallow.webp",
+              "cap": "마시멜로"
+            },
+            {
+              "src": "images/bmb-esh-garden.webp",
+              "cap": "정원"
+            },
+            {
+              "src": "images/bmb-esh-mini-teary.webp",
+              "cap": "쪼꼬미 울먹"
+            }
+          ],
           "prompts": {
             "character": "",
             "outfit": ""
