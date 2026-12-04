@@ -200,7 +200,7 @@
         (list.length ? "" : '<div class="soon-wait"><span class="tiny br">standby</span><p>대기 중 — 아직 잡힌 신호가 없습니다.</p></div>') +
         '<div class="soons">' + list.map(function (t, k) {
           return '<figure class="soon">' +
-            '<div class="meta"><span>( ' + pad(k + 1) + " )</span><span>COMING SOON</span></div>" +
+            '<div class="meta"><span>( ' + pad(k + 1) + " )</span><span>" + esc(t.label || "COMING SOON") + "</span></div>" +
             '<div class="pic">' + (t.img ? '<img src="' + esc(t.img) + '" alt="">' : '<div class="ghost"><span>NO IMAGE</span></div>') +
               '<span class="star4" aria-hidden="true"></span><i class="bk tl"></i><i class="bk br"></i>' +
               '<span class="code">SIG-' + pad(k + 1) + "</span></div>" +
