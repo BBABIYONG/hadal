@@ -134,7 +134,9 @@
       ],
       "lore": [
         "pink"
-      ]
+      ],
+      "series": "tsuji",
+      "part": 1
     },
     {
       "id": "omagaoka",
@@ -402,7 +404,9 @@
           }
         }
       ],
-      "lore": []
+      "lore": [],
+      "series": "tsuji",
+      "part": 2
     },
     {
       "id": "be-my-book",

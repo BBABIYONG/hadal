@@ -835,3 +835,8 @@ body.booting .nav{visibility:hidden}
 .soon-wait .br{color:var(--blue);letter-spacing:.2em}
 .soon-wait p{margin:0;font-family:var(--kr-serif);font-size:1.05rem;color:var(--ink-2)}
 .soon-wait p::after{content:"";display:inline-block;width:2px;height:1em;margin-left:6px;vertical-align:-.12em;background:var(--blue);animation:caret 1s steps(1) infinite}
+
+/* 작품별 필터 줄 */
+.tune.by-work{padding-top:10px;gap:10px 14px;flex-wrap:nowrap;align-items:baseline}
+.tune.by-work .tiny{flex:none;color:var(--ink-3)}
+.tune.by-work .freq button{font-family:var(--sans);font-size:.78rem}

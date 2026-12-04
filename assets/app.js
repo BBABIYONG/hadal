@@ -8,7 +8,7 @@
   var D = null;
   var view = document.getElementById("view");
   var navEl = document.getElementById("nav");
-  var filter = { q: "", tag: "" };
+  var filter = { q: "", tag: "", work: "" };
   var STILL = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var CH = [
@@ -41,7 +41,18 @@
     }).join("");
   }
   function byId(list, id) { for (var i = 0; i < (list || []).length; i++) if (list[i].id === id) return list[i]; return null; }
-  function sorted(list) { return (list || []).slice().sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")); }); }
+  /* 최신순. 같은 시리즈(series)는 그 시리즈의 가장 최근 날짜로 한데 묶고, 안에서는 part 순서대로 */
+  function sorted(list) {
+    list = (list || []).slice();
+    var top = {};
+    list.forEach(function (w) { var k = w.series || w.id, d = String(w.date || ""); if (!top[k] || d > top[k]) top[k] = d; });
+    return list.sort(function (a, b) {
+      var ka = a.series || a.id, kb = b.series || b.id;
+      if (ka !== kb) return top[kb].localeCompare(top[ka]) || ka.localeCompare(kb);
+      if (a.part != null || b.part != null) return (a.part || 0) - (b.part || 0);
+      return String(b.date || "").localeCompare(String(a.date || ""));
+    });
+  }
   function dot(d) { return String(d || "").replace(/-/g, "."); }
   function pad(n) { return String(n).padStart(2, "0"); }
 
@@ -235,6 +246,7 @@
     return entries().filter(function (e) {
       var w = e.w, c = e.c;
       if (filter.tag && (w.tags || []).indexOf(filter.tag) < 0) return false;
+      if (filter.work && w.id !== filter.work) return false;
       if (!q) return true;
       return [c.name, c.en, c.role, w.title, w.code, (w.tags || []).join(" ")].join(" ").toLowerCase().indexOf(q) >= 0;
     });
@@ -275,6 +287,13 @@
           tags.map(function (t) { return '<button type="button" data-tag="' + esc(t) + '" class="' + (filter.tag === t ? "on" : "") + '">' + esc(t) + "</button>"; }).join("") +
         "</div>" +
         '<span class="tiny" id="cnt">' + pad(list.length) + " / " + pad(entries().length) + "</span>" +
+      "</div>" +
+      '<div class="tune by-work"><span class="tiny">WORK ▸</span>' +
+        '<div class="freq" id="wfreq"><button type="button" data-work="" class="' + (filter.work ? "" : "on") + '">ALL</button>' +
+          sorted(D.works).filter(function (w) { return w.public !== false; }).map(function (w) {
+            return '<button type="button" data-work="' + esc(w.id) + '" class="' + (filter.work === w.id ? "on" : "") + '">' + esc(w.title) + "</button>";
+          }).join("") +
+        "</div>" +
       "</div></header>" +
       '<div class="frame" id="slot">' + slot(list) + "</div>";
 
@@ -287,6 +306,10 @@
     document.getElementById("freq").addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return;
       filter.tag = b.getAttribute("data-tag"); renderWorks();
+    });
+    document.getElementById("wfreq").addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return;
+      filter.work = b.getAttribute("data-work"); renderWorks();
     });
   }
 
