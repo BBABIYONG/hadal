@@ -41,11 +41,11 @@
     }).join("");
   }
   function byId(list, id) { for (var i = 0; i < (list || []).length; i++) if (list[i].id === id) return list[i]; return null; }
-  /* 최신순. 같은 시리즈(series)는 그 시리즈의 가장 최근 날짜로 한데 묶고, 안에서는 part 순서대로 */
+  /* 최신순. 같은 시리즈(series)는 시리즈가 처음 나온 날짜 자리에 한데 묶고, 안에서는 part 순서대로 */
   function sorted(list) {
     list = (list || []).slice();
     var top = {};
-    list.forEach(function (w) { var k = w.series || w.id, d = String(w.date || ""); if (!top[k] || d > top[k]) top[k] = d; });
+    list.forEach(function (w) { var k = w.series || w.id, d = String(w.date || ""); if (!top[k] || d < top[k]) top[k] = d; });
     return list.sort(function (a, b) {
       var ka = a.series || a.id, kb = b.series || b.id;
       if (ka !== kb) return top[kb].localeCompare(top[ka]) || ka.localeCompare(kb);
