@@ -425,7 +425,7 @@
           "soon": "세이프 · 19+ 송출 예정"
         }
       ],
-      "thumb": "",
+      "thumb": "images/soon-sepher.webp",
       "tags": [
         "판타지",
         "로맨스"
@@ -440,7 +440,7 @@
           "name": "세페르",
           "en": "SEPHER",
           "role": "세상의 모든 문장을 읽은 마지막 대마법사. 모르는 것이 없는데, 당신 앞에서만은 하려던 말을 까먹는다.",
-          "img": "",
+          "img": "images/soon-sepher.webp",
           "wait": "[수신중]",
           "profile": [
             {
@@ -473,7 +473,7 @@
           "name": "에쉬",
           "en": "ESH",
           "role": "세페르가 만든 파란 불꽃 머리의 집사. 점잖은 존댓말 속에 장난기 가득. 주인 흉을 보다 걸리면 손바닥만 한 불꽃이 된다.",
-          "img": "",
+          "img": "images/soon-esh.webp",
           "wait": "[수신중]",
           "profile": [
             {
