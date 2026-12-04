@@ -432,7 +432,24 @@
             "마코토가 초등학교 3학년 때부터 당신만 좋아해 왔다는 걸 알고 있다.",
             "핑크는 보이지도 들리지도 않는다."
           ],
-          "gallery": [],
+          "gallery": [
+            {
+              "src": "images/tsuji-teppei-drunk.webp",
+              "cap": "취함"
+            },
+            {
+              "src": "images/tsuji-teppei-line.webp",
+              "cap": "선긋기"
+            },
+            {
+              "src": "images/tsuji-teppei-laugh.webp",
+              "cap": "웃음"
+            },
+            {
+              "src": "images/tsuji-teppei-brag.webp",
+              "cap": "허풍"
+            }
+          ],
           "prompts": {
             "character": "",
             "outfit": ""
