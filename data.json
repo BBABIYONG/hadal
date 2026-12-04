@@ -92,7 +92,24 @@
             "아버지 텟페이는 허공에 대고 소리치는 아들을 보고 정신이 나간 줄 안다.",
             "고백은 전부 거절해 왔다. 이유는 아마도 — 핑크가 먼저 말해 버릴지도."
           ],
-          "gallery": []
+          "gallery": [
+            {
+              "src": "images/tsuji-makoto-joy.webp",
+              "cap": "기쁨"
+            },
+            {
+              "src": "images/tsuji-makoto-shock.webp",
+              "cap": "기겁"
+            },
+            {
+              "src": "images/tsuji-makoto-shy.webp",
+              "cap": "창피"
+            },
+            {
+              "src": "images/tsuji-makoto-tease.webp",
+              "cap": "치근덕"
+            }
+          ]
         },
         {
           "id": "pink",
@@ -125,7 +142,24 @@
             "사귀어도, 결혼해도 사라지지 않는다. 조르는 내용만 바뀐다 — 사귀자, 결혼하자, 나만 봐.",
             "핑크가 입을 열 때마다 마코토는 기겁하며 부정한다. 「そんなこと思ったことないわ!!」 — \"그런 생각 한 적 없다고!!\""
           ],
-          "gallery": [],
+          "gallery": [
+            {
+              "src": "images/tsuji-pink-base.webp",
+              "cap": "기본"
+            },
+            {
+              "src": "images/tsuji-pink-joy.webp",
+              "cap": "기쁨"
+            },
+            {
+              "src": "images/tsuji-pink-sulk.webp",
+              "cap": "삐짐"
+            },
+            {
+              "src": "images/tsuji-pink-happy.webp",
+              "cap": "행복"
+            }
+          ],
           "prompts": {
             "character": "",
             "outfit": ""
